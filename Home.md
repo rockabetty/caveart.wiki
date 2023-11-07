@@ -1,3 +1,3 @@
 Welcome to the caveart wiki!
 
-Getting started/installing Caveart
+[First-Time Setup](https://github.com/rockabetty/caveart/wiki/Getting-Started-Coding)
